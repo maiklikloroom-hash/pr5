@@ -1,0 +1,26 @@
+.container-promo.swiper {
+	display: block;
+	position: relative;
+	overflow: hidden;
+	width: 100%;
+}
+
+.container-promo .swiper-slide.promo {
+	height: auto;
+	box-sizing: border-box;
+	margin: 0;
+}
+
+.container-promo .swiper-button-next,
+.container-promo .swiper-button-prev {
+	color: #fff;
+}
+
+.container-promo .swiper-pagination-bullet {
+	background: #fff;
+	opacity: 0.6;
+}
+
+.container-promo .swiper-pagination-bullet-active {
+	opacity: 1;
+}
